@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Dream Atelier app icon">
+  <rect width="512" height="512" rx="112" fill="#182232"/>
+  <circle cx="374" cy="122" r="58" fill="#f27f63"/>
+  <path d="M150 108h212l74 322H76l74-322Z" fill="#fffaf4"/>
+  <path d="M186 108c10 88 35 148 70 180 35-32 60-92 70-180" fill="#287f83" opacity=".92"/>
+  <path d="M126 430c52-92 92-169 130-230 38 61 78 138 130 230H126Z" fill="#c94f70" opacity=".9"/>
+  <path d="M150 108h212l74 322H76l74-322Z" fill="none" stroke="#e5b44d" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M256 98v332" stroke="#182232" stroke-width="16" stroke-linecap="round" opacity=".42"/>
+</svg>
